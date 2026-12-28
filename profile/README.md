@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://fluum.ai/images/fluum-logo-square.svg" alt="Fluum" width="280">
+<img src="https://app.fluum.ai/images/fluum-logo-square.svg" alt="Fluum" width="280">
 
 # Fluum
 
